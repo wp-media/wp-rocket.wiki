@@ -1,2 +1,2 @@
-## Development Handbook
-The development handbook section contains everything you need to know to contribute to WP Rocket code.
+## [Development Handbook](https://github.com/wp-media/wp-rocket/wiki/WP-Rocket-Development-Handbook)
+The [Development Handbook](https://github.com/wp-media/wp-rocket/wiki/WP-Rocket-Development-Handbook) section contains everything you need to know to contribute to WP Rocket code.
