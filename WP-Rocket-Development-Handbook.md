@@ -44,7 +44,7 @@ Classes than need to hook on actions and filters need to:
 * implement the `WP_Rocket\Event_Management\Subscriber_Interface`
 * use the `get_subscribed_events` method to associate callbacks to the actions/filters
 
-To add the subscriber to the event manager, it needs to be listed in the `classes/class-plugin.php` file, along the other existing subscribers.
+To add the subscriber to the event manager, it needs to be listed in the `classes/class-plugin.php` file, along the other existing subscribers. [A boilerplate subscriber](https://github.com/wp-media/wp-rocket/wiki/Boilerplate-Subscriber) is available a starting point.
 
 ## Testing Suite
 WP Rocket testing suite is located in the `tests` folder at the root of the project.
