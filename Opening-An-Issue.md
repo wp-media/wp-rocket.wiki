@@ -1,4 +1,4 @@
-We use GitHub to document confirmed bugs. For support and questions, and new feature requests [please write to support directly](https://wp-rocket.me/support/).
+We use GitHub to document confirmed bugs. For product support, questions, and new feature requests [please write to support directly](https://wp-rocket.me/support/).
 
 ## Prerequisites
 
