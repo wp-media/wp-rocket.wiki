@@ -1,4 +1,4 @@
-We use GitHub to document confirmed bugs. For support and questions, [please write to support directly](https://wp-rocket.me/support/). To submit new feature requests, [please use this form](https://www.wrike.com/frontend/requestforms/index.html?token=eyJhY2NvdW50SWQiOjIwMDkyNDYsInRhc2tGb3JtSWQiOjEzODYwNH0JNDcwNjg5MTIzOTkxNQlhZWUxMTVjMDNjZmEwNDBjOTcxZDA1ODEwYTlmNzYzYjMzOWVhNDg4NjFjZmI0ZDlkNzgxNTY3YTc3MWYzYzVm).
+We use GitHub to document confirmed bugs. For support and questions, and new feature requests [please write to support directly](https://wp-rocket.me/support/).
 
 ## Prerequisites
 
