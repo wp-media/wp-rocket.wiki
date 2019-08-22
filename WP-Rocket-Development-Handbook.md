@@ -19,6 +19,12 @@ You can get the values from your WP Rocket account.
 
 Once the plugin is up and running, you can start contributing!
 
+### VSCode Extensions
+- https://marketplace.visualstudio.com/items?itemName=jpagano.wordpress-vscode-extensionpack
+- https://github.com/sandhje/vscode-phpmd
+- https://github.com/neild3r/vscode-php-docblocker
+- https://github.com/CoenraadS/BracketPair
+
 ## Coding Standards
 WP Rocket is following the [WordPress Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/), with some exceptions configured in the `phpcs.xml` file found at the root of the project.
 
