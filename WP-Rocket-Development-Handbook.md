@@ -63,6 +63,8 @@ Both set of tests can be easily run by using the following commands:
 * `composer test-unit` to run unit tests
 * `composer test-integration` to run integration tests
 
+More details about the [Writing Tests page](https://github.com/wp-media/wp-rocket/wiki/Writing-Tests).
+
 ### Automated testing
 For each new pull request, tests will automatically run using [Travis CI](https://travis-ci.org/wp-media/wp-rocket), on a matrix of PHP and WP installations, to make sure the code is validated against the PHP & WP versions supported by WP Rocket.
 
