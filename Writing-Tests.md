@@ -42,3 +42,6 @@ class TestMethodTested extends TestCase {
     public function testShouldDoSomethingWhenCondition() {}
 }
 ```
+
+## Testing Strategy
+Only test public methods. Private methods behaviours will be asserted by the result of the public methods using them.
