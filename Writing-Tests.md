@@ -36,7 +36,7 @@ class TestMethodTested extends TestCase {
 ```
 namespace WP_Rocket\Tests\Integration\TestedClass;
 
-use PHPUnit\Framework\TestCase;
+use WP_Rocket\Tests\Integration\TestCase;
 
 class TestMethodTested extends TestCase {
     public function testShouldDoSomethingWhenCondition() {}
