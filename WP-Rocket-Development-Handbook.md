@@ -43,7 +43,7 @@ The project is using the root `WP_Rocket` namespace, with subnamespaces mapping 
 WP Rocket uses [League/Container v2](https://container.thephpleague.com/2.x/) as its dependency injection container. Each new class added to the project should be registered and instantiated using the container, and its service provider feature if needed. Service Providers can be found in the `classes/ServiceProvider` folder.
 
 ### Event Manager & Subscriber System
-WordPress uses a way to interact/modify pieces of code, called [Hooks](https://developer.wordpress.org/plugins/hooks/). WP Rocket interacts with it via an event manager & subscribers system, which can be found in `classes/event-management` folder. This interface allows the plugin to decouple from WordPress itself, and make its codebase easier to manager and test.
+WordPress uses a way to interact/modify pieces of code, called [Hooks](https://developer.wordpress.org/plugins/hooks/). WP Rocket interacts with it via an event manager & subscribers system, which can be found in `classes/event-management` folder. This interface allows the plugin to decouple from WordPress itself, and make its codebase easier to manage and test.
 
 Classes than need to hook on actions and filters need to:
 * be created in the `classes/subscriber` folder
@@ -62,6 +62,7 @@ There is currently two types of testing:
 Both set of tests can be easily run by using the following commands:
 * `composer test-unit` to run unit tests
 * `composer test-integration` to run integration tests
+* `composer run-tests` to run both
 
 More details about how to write tests on the [Writing Tests page](https://github.com/wp-media/wp-rocket/wiki/Writing-Tests).
 
