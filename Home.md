@@ -7,5 +7,3 @@ The [Development Handbook](https://github.com/wp-media/wp-rocket/wiki/WP-Rocket-
 Base code you can use to create a new subscriber for our event management system, to interact with WordPress hooks.
 ### [Writing Tests](https://github.com/wp-media/wp-rocket/wiki/Writing-Tests)
 A guide to help you write unit and integration tests for WP Rocket.
-### [Managing WP Rocket Translations](https://github.com/wp-media/wp-rocket/wiki/Managing-Plugin-Translations)
-A guide about the process to push and pull translations files between Github and Transifex when new strings need to be translated.
